@@ -5,29 +5,29 @@ description = "Neural network LeetCode contest rating predictor (FastAPI + NumPy
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
-    "fastapi==0.162.0",
-    "pydantic==2.14.2",
-    "numpy==2.5.4",
-    "uvicorn[standard]==0.54.0",
-    "httpx==0.28.1",
-    "redis==8.1.0",
+    "fastapi==0.165.0",
+    "pydantic==2.14.4",
+    "numpy==2.5.5",
+    "uvicorn[standard]==0.55.0",
+    "httpx==0.29.0",
+    "redis==8.2.0",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest==9.2.0",
-    "pytest-asyncio==1.4.1",
+    "pytest-asyncio==1.5.0",
 ]
 # Training-only extras, mirroring requirements-ml.txt. Kept as an extra so
 # uv.lock records hashes for them and the Docker build can install them
 # verifiably. Never imported by the served application.
 ml = [
-    "tensorflow==2.21.0",
+    "tensorflow==2.22.0",
     "keras==3.15.1",
     "scikit-learn==1.9.1",
     "joblib==1.6.0",
-    "huggingface-hub==2.4.0",
-    "pyarrow==26.0.0",
+    "huggingface-hub==2.5.0",
+    "pyarrow==26.0.1",
 ]
 
 # Mirrors requirements-dev.txt. uv sync installs this group by default, so CI
@@ -37,15 +37,15 @@ ml = [
 [dependency-groups]
 dev = [
     "black==26.10.1",
-    "ruff==0.17.3",
+    "ruff==0.17.6",
     "isort==9.0.2",
     "pre-commit==4.7.0",
     "pytest==9.2.0",
-    "pytest-asyncio==1.4.1",
+    "pytest-asyncio==1.5.0",
     "requests==2.34.2",
     "tqdm==4.70.1",
-    "huggingface-hub==2.4.0",
-    "pyarrow==26.0.0",
+    "huggingface-hub==2.5.0",
+    "pyarrow==26.0.1",
 ]
 
 [build-system]

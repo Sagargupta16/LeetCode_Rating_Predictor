@@ -55,7 +55,7 @@ jobs:
         # rejects with 400 (failed every scheduled run since 2026-08-17).
         # v7.0.11 restricted the prune to self-hosted runners; v8 targets
         # checkout@v6 and Node 24.
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           branch: chore/refresh-training-data
           add-paths: docs/backtest.md
