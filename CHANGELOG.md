@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.6.2] - 2026-12-28
+
+### Added
+
+- CI fails when `requirements.lock.txt` or `requirements-ml.lock.txt` differs
+  from what `uv export` writes from `uv.lock` (comment lines are ignored). CI
+  installs from `uv.lock`, so a lock file that drifted from it passed every
+  check and failed only where it is installed with `--require-hashes`, as the
+  2.4.x `pydantic-core` hashes did (see 2.5.0).
+
 ## [2.6.1] - 2026-11-26
 
 ### Changed

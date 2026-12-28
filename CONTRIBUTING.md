@@ -90,6 +90,9 @@ uv export --no-dev --no-emit-project --format requirements-txt -o requirements.l
 uv export --no-dev --no-emit-project --extra ml --format requirements-txt -o requirements-ml.lock.txt
 ```
 
+CI fails if either lock file no longer matches `uv.lock` (comment lines are
+ignored).
+
 Python is pinned to 3.12 (`runtime.txt`, `.python-version`, `render.yaml`,
 `Dockerfile`, CI) to match the Render deploy, and TensorFlow 2.21 publishes no
 3.14 wheels. `renovate.json` caps Python below 3.13 so the monthly update keeps
