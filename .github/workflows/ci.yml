@@ -18,6 +18,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: uv sync --locked --no-install-project --no-build
+      # Deploys install requirements.lock.txt with --require-hashes; uv sync reads
+      # only uv.lock. On a diff, re-run the uv export commands in CONTRIBUTING.md.
+      - name: Lock files match uv.lock
+        run: |
+          uv export --quiet --frozen --no-dev --no-emit-project --format requirements-txt --output-file /tmp/requirements.lock.txt
+          uv export --quiet --frozen --no-dev --no-emit-project --extra ml --format requirements-txt --output-file /tmp/requirements-ml.lock.txt
+          diff <(grep -vE '^[[:space:]]*#' requirements.lock.txt) <(grep -vE '^[[:space:]]*#' /tmp/requirements.lock.txt)
+          diff <(grep -vE '^[[:space:]]*#' requirements-ml.lock.txt) <(grep -vE '^[[:space:]]*#' /tmp/requirements-ml.lock.txt)
+        shell: bash
       - name: Ruff
         run: uv run --no-sync --no-build ruff check .
       - name: Pytest

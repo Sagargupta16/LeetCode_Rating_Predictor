@@ -586,7 +586,8 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 
 GitHub Actions:
 
-- **CI** (push and PR to `main`): `python` job runs `uv sync --locked`, Ruff and
+- **CI** (push and PR to `main`): `python` job runs `uv sync --locked`, checks
+  that both `requirements*.lock.txt` files match `uv.lock`, then runs Ruff and
   pytest; `node` job runs `npm ci`, Vitest, `vite build` and the extension tests. Black and isort run
   through pre-commit locally.
 - **CodeQL** (GitHub default setup): on push and weekly.
