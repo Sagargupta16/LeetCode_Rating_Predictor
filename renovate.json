@@ -1,1 +1,16 @@
-{"$schema":"https://docs.renovatebot.com/renovate-schema.json","extends":["github>Sagargupta16/shared-workflows"],"packageRules":[{"description":"Python stays on 3.12 to match Render, runtime.txt and CI; TensorFlow 2.21 ships no 3.14 wheels","matchDepNames":["python"],"allowedVersions":"<3.13"}]}
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>Sagargupta16/shared-workflows"],
+  "packageRules": [
+    {
+      "description": "Python stays on 3.12 to match Render, runtime.txt and CI; TensorFlow 2.21 ships no 3.14 wheels",
+      "matchDepNames": ["python"],
+      "allowedVersions": "<3.13"
+    },
+    {
+      "description": "Both files are exported from uv.lock and CI compares them, so a bump in the export alone can never pass. Update uv.lock and export again (CONTRIBUTING.md).",
+      "matchFileNames": ["requirements.lock.txt", "requirements-ml.lock.txt"],
+      "enabled": false
+    }
+  ]
+}
