@@ -27,7 +27,7 @@ ml = [
     "scikit-learn==1.10.0",
     "joblib==1.6.0",
     "huggingface-hub==2.9.0",
-    "pyarrow==26.0.1",
+    "pyarrow==27.0.0",
 ]
 
 # Mirrors requirements-dev.txt. uv sync installs this group by default, so CI
@@ -45,7 +45,7 @@ dev = [
     "requests==2.34.2",
     "tqdm==4.70.2",
     "huggingface-hub==2.9.0",
-    "pyarrow==26.0.1",
+    "pyarrow==27.0.0",
 ]
 
 [build-system]

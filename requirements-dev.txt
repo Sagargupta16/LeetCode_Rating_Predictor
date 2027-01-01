@@ -9,4 +9,4 @@ pytest-asyncio==1.5.0
 requests==2.34.2
 tqdm==4.70.2
 huggingface-hub==2.9.0
-pyarrow==26.0.1
+pyarrow==27.0.0
