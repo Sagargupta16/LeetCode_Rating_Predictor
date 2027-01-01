@@ -5,9 +5,9 @@ description = "Neural network LeetCode contest rating predictor (FastAPI + NumPy
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
-    "fastapi==0.168.4",
+    "fastapi==0.170.9",
     "pydantic==2.14.4",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
     "uvicorn[standard]==0.58.0",
     "httpx==0.29.0",
     "redis==8.2.1",
@@ -26,7 +26,7 @@ ml = [
     "keras==3.16.0",
     "scikit-learn==1.10.0",
     "joblib==1.6.0",
-    "huggingface-hub==2.8.0",
+    "huggingface-hub==2.9.0",
     "pyarrow==26.0.1",
 ]
 
@@ -44,7 +44,7 @@ dev = [
     "pytest-asyncio==1.5.0",
     "requests==2.34.2",
     "tqdm==4.70.2",
-    "huggingface-hub==2.8.0",
+    "huggingface-hub==2.9.0",
     "pyarrow==26.0.1",
 ]
 

@@ -4,9 +4,9 @@
 # No ML framework here on purpose: inference runs on numpy against the exported
 # artifacts in models/. TensorFlow, Keras, scikit-learn and joblib are only
 # needed to train and export, and live in requirements-ml.txt.
-fastapi==0.168.4
+fastapi==0.170.9
 pydantic==2.14.4
-numpy==2.5.5
+numpy==2.6.0
 uvicorn[standard]==0.58.0
 httpx==0.29.0
 redis==8.2.1

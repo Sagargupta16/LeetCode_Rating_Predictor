@@ -5,5 +5,5 @@ tensorflow==2.22.1
 keras==3.16.0
 scikit-learn==1.10.0
 joblib==1.6.0
-huggingface-hub==2.8.0
+huggingface-hub==2.9.0
 pyarrow==26.0.1
